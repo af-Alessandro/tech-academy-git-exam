@@ -224,6 +224,7 @@ h3 {
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
 }
 
+.why-grid,
 .steps {
   display: grid;
   gap: 20px;
@@ -231,6 +232,7 @@ h3 {
 }
 
 .course-card,
+.why-grid article,
 .steps article,
 .contact-box {
   background: #ffffff;
@@ -238,6 +240,18 @@ h3 {
   border-radius: 8px;
   box-shadow: 0 16px 40px rgba(25, 32, 46, 0.08);
   padding: 26px;
+}
+
+.why {
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 8px;
+  padding: 42px;
+}
+
+.why-grid article {
+  background: #f5f7fb;
+  box-shadow: none;
 }
 
 .course-icon {
@@ -337,8 +351,13 @@ footer {
   }
 
   .courses-grid,
+  .why-grid,
   .steps {
     grid-template-columns: 1fr;
+  }
+
+  .why {
+    padding: 30px 22px;
   }
 
   .code-window {
